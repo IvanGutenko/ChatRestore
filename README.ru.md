@@ -95,6 +95,26 @@ chat-restore export --adb-json output/adb_scan/adb_scan.json --mtproto-json outp
 
 ---
 
+## Мобильное приложение (Android и iOS)
+
+В каталоге `mobile/` находится мобильное приложение ChatRestore (React Native + Expo + TypeScript), которое позволяет искать пользователей и просматривать восстановленные профили прямо на телефоне:
+
+- **Экран «Найденные пользователи» прямо внутри ChatRestore:** поиск по имени, `@username`, номеру телефона и ID; фильтры по статусу (`Resolved`, `Active`, `Archived`, `Unresolved`) и аккаунту Telegram; карточка профиля с историей имён, источниками восстановления, кнопкой `Open in Telegram` (`https://t.me/...` / `tg://openmessage?user_id=...`), копированием и экспортом в CSV.
+- **Прямой MTProto-сканер:** вход по вашим `api_id` и `api_hash` с `my.telegram.org` (хранятся локально в `expo-secure-store`) для сбора контактов, активных/архивных диалогов, чёрного списка и истории звонков.
+- **Импорт JSON и официального экспорта Telegram:** загрузка `mtproto_sync.json`, `adb_scan.json`, `ios_scan.json` или `result.json`, а также встроенный синтетический демо-набор.
+- **Нативные Android-модули:** чтение `UsageStats` (`SHORTCUT_INVOCATION`) и опциональный `NotificationListenerService` для фиксации входящих отправителей Telegram. На iOS из-за песочницы ОС без джейлбрейка работают прямой MTProto и импорт JSON.
+
+**Установка на телефон:**
+- **Android (`.apk`):** скачайте артефакт `ChatRestore-android-apk` из раздела [**GitHub Actions (`Mobile Android APK`)**](https://github.com/IvanGutenko/ChatRestore/actions/workflows/mobile-android.yml) (или из GitHub Releases при тегах `v*`) и установите APK на телефон.
+- **iOS и Android из исходников (Expo):**
+  ```bash
+  cd mobile
+  npm install
+  npx expo start
+  ```
+
+---
+
 ## Важное предупреждение перед получением root
 
 **Не разблокируйте загрузчик на Android ради восстановления текущих данных!** На большинстве смартфонов (включая Samsung) разблокировка загрузчика принудительно запускает **Factory Reset** и стирает `/data` ещё до появления root-прав. Сначала всегда снимайте всё доступное без root через `adb-scan` и `mtproto-sync`.

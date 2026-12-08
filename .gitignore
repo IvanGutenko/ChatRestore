@@ -12,3 +12,8 @@ build/
 dist/
 Промпт.md
 SEO_На_будущее.md
+mobile/node_modules/
+mobile/.expo/
+mobile/android/
+mobile/ios/
+mobile/dist/

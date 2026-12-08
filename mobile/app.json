@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "ChatRestore",
+    "slug": "chat-restore",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "chatrestore",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.chatrestore.app",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["tg"]
+      }
+    },
+    "android": {
+      "package": "com.chatrestore.app",
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "./plugins/withAndroidForensics"
+    ]
+  }
+}
