@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ChatRestore — Telegram Forensics &amp; Deleted Chat Recovery">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Left forensic node icon -->
+  <g transform="translate(88, 76)">
+    <rect x="0" y="0" width="168" height="168" rx="28" fill="#0f172a" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M 42 54 H 126 M 42 84 H 104 M 42 114 H 86" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="118" cy="112" r="22" fill="#0b1120" stroke="#34d399" stroke-width="6"/>
+    <path d="M 134 128 L 150 144" stroke="#34d399" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & subtitle -->
+  <text x="296" y="132" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="60" font-weight="800" fill="#f8fafc" letter-spacing="-1">
+    ChatRestore
+  </text>
+  <rect x="298" y="148" width="180" height="4" rx="2" fill="url(#accent)"/>
+  <text x="296" y="190" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="500" fill="#cbd5e1">
+    Open-Source Telegram Deleted Chat, Contact &amp; Media Recovery
+  </text>
+  <text x="296" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#7dd3fc">
+    Android (ADB + UsageStats + Cache) • iOS (Local Backup + Postbox) • MTProto Orphan Diff • 100% Local
+  </text>
+</svg>

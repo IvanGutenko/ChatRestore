@@ -1,0 +1,14 @@
+.venv/
+.env
+*.session*
+output/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+Промпт.md
+SEO_На_будущее.md

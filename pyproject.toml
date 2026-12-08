@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chat-restore"
+version = "0.1.0"
+description = "ChatRestore Stage 1 CLI: Android ADB forensics, MTProto ID resolver, and orphan media diff for Telegram"
+requires-python = ">=3.11"
+dependencies = [
+    "telethon>=1.37",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+chat-restore = "chat_restore.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chat_restore*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
