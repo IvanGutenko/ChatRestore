@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Recover deleted Telegram chats, contacts, `@usernames`, voice notes, documents, and cached media — even without a prior backup.</strong>
+  <strong>Recover deleted Telegram chats, contacts, <code>@usernames</code>, voice notes, documents, and cached media — even without a prior backup.</strong>
 </p>
 
 <p align="center">
@@ -23,6 +23,12 @@
 **ChatRestore** is a local-first digital forensics toolkit built to **recover deleted Telegram chats, identify lost contacts (`@username`, User ID, phone, bio), and surface orphaned media files** (photos, videos, `.ogg` voice notes, and extensionless documents) after a chat has been deleted — including *"Delete for both sides"*, **without requiring a pre-created Telegram export**.
 
 > **100% Local & Read-Only:** Your sessions, phone numbers, API keys, and recovered artifacts never leave your computer.
+
+## Demo
+
+<p align="center">
+  <img src="assets/demo.gif" alt="ChatRestore Interactive Demo" width="100%" />
+</p>
 
 ---
 
