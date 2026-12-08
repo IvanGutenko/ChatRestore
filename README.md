@@ -160,21 +160,12 @@ Open `output/export/dashboard.html` in any browser to search, filter, and open r
 
 ## Mobile App (Android & iOS)
 
-The `mobile/` workspace contains the cross-platform React Native (Expo + TypeScript) mobile client so you can browse recovered users and run Telegram recovery directly on your phone:
+ChatRestore follows an **Open-Core** distribution model:
 
-- **Found Users screen inside ChatRestore:** Search across names, `@usernames`, phone numbers, and numeric IDs; filter by recovery status (`Resolved`, `Active`, `Archived`, `Unresolved`) and Telegram account slot; inspect full profile details, provenance sources, `Open in Telegram` deep-links (`https://t.me/...` / `tg://openmessage?user_id=...`), copy actions, and CSV export.
-- **Direct MTProto recovery:** Sign in with your own `my.telegram.org` `api_id` / `api_hash` (stored locally via `expo-secure-store`) to resolve contacts, active/archived dialogs, blocklist peers, and call logs over TLS WebSockets.
-- **JSON & Official Telegram Export import:** Load `mtproto_sync.json`, `adb_scan.json`, `ios_scan.json`, or Telegram Desktop/Mobile `result.json` straight into the app (`Scan` tab) or try the synthetic demo dataset.
-- **Android on-device hooks:** Includes a custom native Kotlin module (`PACKAGE_USAGE_STATS` for Telegram shortcut events and an opt-in `NotificationListenerService` for incoming Telegram sender captures). On iOS, OS sandboxing blocks background access to Telegram's container, so Direct MTProto + JSON import work natively without jailbreak.
-
-**Install or run on your phone:**
-- **Android APK:** Download the `ChatRestore-android-apk` artifact from the [**GitHub Actions (`Mobile Android APK`)**](https://github.com/IvanGutenko/ChatRestore/actions/workflows/mobile-android.yml) workflow runs (or attached to GitHub Releases on `v*` tags) and sideload it onto your Android phone.
-- **iOS & Android from source (Expo):**
-  ```bash
-  cd mobile
-  npm install
-  npx expo start
-  ```
+- **Open-Source Core (this repository, MIT):** The Python desktop forensic CLI (`adb-scan`, `ios-scan`, `mtproto-sync`, `pull-media`, `export`) and offline HTML dashboard stay 100% open-source so security researchers and developers can audit the recovery pipeline.
+- **ChatRestore Mobile App (Android `.apk` / iOS):** A dedicated mobile client featuring a built-in **Found Users** browser, direct on-device MTProto scanning, Android `UsageStats` & notification hooks, and JSON/Telegram Export import.
+  - **Free preview:** Highlights the top 3 hardest-to-find forensic discoveries (e.g., local UsageStats + MTProto matches, pre-deletion notification captures, Saved Messages forwards, shared group members, and top-peer traces).
+  - **Pro unlock & early APK builds:** Contact [**@wertdxq on Telegram**](https://t.me/wertdxq).
 
 ---
 

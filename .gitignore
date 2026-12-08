@@ -12,6 +12,7 @@ build/
 dist/
 Промпт.md
 SEO_На_будущее.md
+scripts/generate_pro_key.py
 mobile/node_modules/
 mobile/.expo/
 mobile/android/
