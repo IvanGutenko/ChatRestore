@@ -97,12 +97,14 @@ chat-restore export --adb-json output/adb_scan/adb_scan.json --mtproto-json outp
 
 ## Мобильное приложение (Android и iOS)
 
+> **Скачать на Android:** [**ChatRestore-v0.2.0-android.apk**](https://github.com/IvanGutenko/ChatRestore/releases/latest/download/ChatRestore-v0.2.0-android.apk) · [**Страница релиза (`v0.2.0`)**](https://github.com/IvanGutenko/ChatRestore/releases/tag/v0.2.0)
+
 ChatRestore развивается по модели **Open-Core**:
 
 - **Открытое ядро (этот репозиторий, MIT):** консольный Python-инструментарий (`adb-scan`, `ios-scan`, `mtproto-sync`, `pull-media`, `export`) и оффлайн HTML-отчёт полностью открыты для аудита и локального запуска с ПК.
 - **Мобильное приложение ChatRestore (Android `.apk` / iOS):** отдельное мобильное приложение с экраном **«Найденные пользователи»** прямо внутри ChatRestore, прямым MTProto-сканером, нативными модулями Android (`UsageStats` + перехват уведомлений) и импортом JSON.
   - **Бесплатный просмотр:** автоматически выбирает и открывает **3 самых сложных находки**, которые пользователь не смог бы найти вручную (совпадения Android `UsageStats`, уведомления до удаления, пересылки в «Избранном», общие группы, скрытые `top_peers`).
-  - **Разблокировка Pro и получение APK:** пишите в Telegram [**@wertdxq**](https://t.me/wertdxq).
+  - **Разблокировка Pro и доступ к iOS:** пишите в Telegram [**@wertdxq**](https://t.me/wertdxq).
 
 ---
 

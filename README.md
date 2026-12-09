@@ -160,12 +160,14 @@ Open `output/export/dashboard.html` in any browser to search, filter, and open r
 
 ## Mobile App (Android & iOS)
 
+> **Download Android App:** [**ChatRestore-v0.2.0-android.apk**](https://github.com/IvanGutenko/ChatRestore/releases/latest/download/ChatRestore-v0.2.0-android.apk) · [**All Releases (`v0.2.0`)**](https://github.com/IvanGutenko/ChatRestore/releases/tag/v0.2.0)
+
 ChatRestore follows an **Open-Core** distribution model:
 
 - **Open-Source Core (this repository, MIT):** The Python desktop forensic CLI (`adb-scan`, `ios-scan`, `mtproto-sync`, `pull-media`, `export`) and offline HTML dashboard stay 100% open-source so security researchers and developers can audit the recovery pipeline.
 - **ChatRestore Mobile App (Android `.apk` / iOS):** A dedicated mobile client featuring a built-in **Found Users** browser, direct on-device MTProto scanning, Android `UsageStats` & notification hooks, and JSON/Telegram Export import.
   - **Free preview:** Highlights the top 3 hardest-to-find forensic discoveries (e.g., local UsageStats + MTProto matches, pre-deletion notification captures, Saved Messages forwards, shared group members, and top-peer traces).
-  - **Pro unlock & early APK builds:** Contact [**@wertdxq on Telegram**](https://t.me/wertdxq).
+  - **Pro unlock & iOS access:** Contact [**@wertdxq on Telegram**](https://t.me/wertdxq).
 
 ---
 
