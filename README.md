@@ -160,7 +160,7 @@ Open `output/export/dashboard.html` in any browser to search, filter, and open r
 
 ## Mobile App (Android & iOS)
 
-> **Download Android App:** [**ChatRestore-v0.2.0-android.apk**](https://github.com/IvanGutenko/ChatRestore/releases/latest/download/ChatRestore-v0.2.0-android.apk) · [**All Releases (`v0.2.0`)**](https://github.com/IvanGutenko/ChatRestore/releases/tag/v0.2.0)
+> **Download Android App:** [**ChatRestore-v0.3.0-android.apk**](https://github.com/IvanGutenko/ChatRestore/releases/latest/download/ChatRestore-v0.3.0-android.apk) · [**All Releases (`v0.3.0`)**](https://github.com/IvanGutenko/ChatRestore/releases/tag/v0.3.0)
 
 ChatRestore follows an **Open-Core** distribution model:
 

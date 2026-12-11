@@ -97,7 +97,7 @@ chat-restore export --adb-json output/adb_scan/adb_scan.json --mtproto-json outp
 
 ## Мобильное приложение (Android и iOS)
 
-> **Скачать на Android:** [**ChatRestore-v0.2.0-android.apk**](https://github.com/IvanGutenko/ChatRestore/releases/latest/download/ChatRestore-v0.2.0-android.apk) · [**Страница релиза (`v0.2.0`)**](https://github.com/IvanGutenko/ChatRestore/releases/tag/v0.2.0)
+> **Скачать на Android:** [**ChatRestore-v0.3.0-android.apk**](https://github.com/IvanGutenko/ChatRestore/releases/latest/download/ChatRestore-v0.3.0-android.apk) · [**Страница релиза (`v0.3.0`)**](https://github.com/IvanGutenko/ChatRestore/releases/tag/v0.3.0)
 
 ChatRestore развивается по модели **Open-Core**:
 
